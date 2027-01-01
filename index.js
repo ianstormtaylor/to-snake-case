@@ -15,5 +15,5 @@ module.exports = toSnakeCase
  */
 
 function toSnakeCase(string) {
-  return toSpace(string).replace(/\s/g, '_')
+  return toSpace(string.trim()).replace(/\s/g, '_')
 }

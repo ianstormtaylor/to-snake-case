@@ -23,6 +23,12 @@ var strings = {
  */
 
 describe('to-snake-case', function () {
+  it('recognizes camel case with surrounding whitespace', function () {
+    assert.equal(snake(' aB'), 'a_b')
+    assert.equal(snake('aB '), 'a_b')
+    assert.equal(snake('\t aB \n'), 'a_b')
+  })
+
   for (var key in strings) test(key)
 })
 
